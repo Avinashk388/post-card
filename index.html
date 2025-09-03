@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook Post UI Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="fb-post-wrapper">
+    <div class="post-header">
+      <img src="avatar.jpg" alt="User Avatar" class="avatar">
+      <div class="post-user-info">
+        <span class="username">Jaahid Hasan</span>
+        <div class="post-settings">
+          <span class="privacy">🌐 Public</span>
+        </div>
+      </div>
+    </div>
+
+    <textarea placeholder="What's on your mind, Jaahid?" class="post-input"></textarea>
+
+    <div class="upload-buttons">
+      <button class="upload-btn" id="photoUpload">📷 Add Photo</button>
+      <button class="upload-btn" id="videoUpload">🎥 Add Video</button>
+    </div>
+
+    <div class="preview-section" id="previewSection"></div>
+
+    <div class="post-footer">
+      <button class="next-btn">Next</button>
+      <div class="post-options">
+        <span>😀</span>
+        <span>📍</span>
+        <span>💚</span>
+        <span>👥</span>
+      </div>
+    </div>
+  </div>
+
+  <input type="file" id="fileInput" accept="image/*,video/*" hidden>
+
+  <script src="index.js"></script>
+</body>
+</html>
